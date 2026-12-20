@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ResumeForge - build and download a professional resume online.">
+  <title>ResumeForge | Resume Builder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="blue">
+  <header class="topbar">
+    <h1>Resume<span>Forge</span></h1>
+    <div class="actions">
+      <label for="theme" class="sr">Theme</label>
+      <select id="theme">
+        <option value="blue">Blue theme</option>
+        <option value="green">Green theme</option>
+        <option value="dark">Dark theme</option>
+      </select>
+      <button type="button" id="resetBtn" class="ghost">Reset</button>
+      <button type="button" id="printBtn">Download PDF</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="editor" aria-label="Resume editor">
+      <h2>Personal Details</h2>
+      <label>Full Name<input id="name" type="text"></label>
+      <label>Job Role<input id="role" type="text"></label>
+      <div class="two">
+        <label>Email<input id="email" type="email"></label>
+        <label>Phone<input id="phone" type="tel"></label>
+      </div>
+      <label>Location<input id="location" type="text"></label>
+      <div class="two">
+        <label>LinkedIn<input id="linkedin" type="text"></label>
+        <label>GitHub<input id="github" type="text"></label>
+      </div>
+
+      <h2>Career Summary</h2>
+      <textarea id="summary" rows="4"></textarea>
+
+      <h2>Education</h2>
+      <div id="education"></div>
+      <button type="button" class="ghost" id="addEdu">+ Add Education</button>
+
+      <h2>Projects</h2>
+      <div id="projects"></div>
+      <button type="button" class="ghost" id="addProj">+ Add Project</button>
+
+      <h2>Skills</h2>
+      <input id="skills" type="text" placeholder="Separate skills with commas">
+    </section>
+
+    <aside class="sheet-wrap" aria-label="Resume preview">
+      <article id="preview" class="sheet"></article>
+    </aside>
+  </main>
+
+  <footer class="footer">Designed and built by Manjunath B Patil (1EP24CS078) | Dept. of CSE, EPCET</footer>
+  <script src="script.js"></script>
+</body>
+</html>
